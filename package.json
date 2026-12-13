@@ -1,0 +1,49 @@
+{
+  "name": "gitshame",
+  "version": "0.1.0",
+  "description": "A CLI that inspects your Git history and tells you exactly how shit you are at software development.",
+  "type": "module",
+  "author": "Kieron Skelton",
+  "license": "MIT",
+  "keywords": [
+    "git",
+    "cli",
+    "roast",
+    "humor",
+    "developer-tools",
+    "repository-analysis",
+    "code-review"
+  ],
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "typescript": "^7.0.2"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/cli.js",
+    "prepack": "npm run build"
+  },
+  "bin": {
+    "gitshame": "./dist/cli.js"
+  },
+  "dependencies": {
+    "boxen": "^9.0.0",
+    "chalk": "^6.0.1",
+    "commander": "^15.1.0"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "files": [
+    "dist",
+    "SECURITY.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kier2023/gitshame.git"
+  },
+  "homepage": "https://github.com/kier2023/gitshame#readme",
+  "bugs": {
+    "url": "https://github.com/kier2023/gitshame/issues"
+  }
+}
