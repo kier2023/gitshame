@@ -15,7 +15,7 @@ You have the right to remain silent. Unfortunately, Git has receipts.
 ## Installation
 
 ```bash
-npm install -g gitshame
+npm install -g @kier7744/gitshame
 ```
 
 ### Requirements
@@ -189,7 +189,7 @@ It contains profanity, sarcasm, deliberately offensive humour and absolutely unn
 If that bothers you, uninstall it.
 
 ```bash
-npm uninstall -g gitshame
+npm uninstall -g @kier7744/gitshame
 ```
 
 There. Even the instructions for leaving are better documented than half your projects.
