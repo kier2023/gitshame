@@ -1,5 +1,5 @@
 {
-  "name": "gitshame",
+  "name": "@kier7744/gitshame",
   "version": "0.1.0",
   "description": "A CLI that inspects your Git history and tells you exactly how shit you are at software development.",
   "type": "module",
@@ -45,5 +45,8 @@
   "homepage": "https://github.com/kier2023/gitshame#readme",
   "bugs": {
     "url": "https://github.com/kier2023/gitshame/issues"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }
